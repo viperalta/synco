@@ -55,27 +55,31 @@ const isInformationalEvent = (eventSummary) => {
 };
 
 const ASISTENTES_PASCO = [
-  'Vicho', 'Buri', 'Andre', 'Bastian', 'Diego', 'Catalina',
+  'Vicho', 'Buri', 'Andre', 'Bastian', 'Diogo Karpov', 'Catalina',
   'Claudio andres', 'Gabi', 'Javi Soto', 'Jorge', 'Kitsu', 'Lucas', 'Mariano',
-  'Romy', 'Sofi', 'Fernando', 'Dafne', 'Coté', 'Javo', 'Keno', 'Andrés',
+  'Romy', 'Sofi', 'Rey Fernando', 'Dafne', 'Coté', 'Javo', 'Keno', 'Andrés',
+  'Lua', 'Bremer', 'Benja', 'Clau',
 ];
 
 const ASISTENTES_ORIENTE = [
-  'Vicho', 'Lucas', 'Buri', 'Diego', 'Catalina',
+  'Vicho', 'Lucas', 'Buri', 'Diogo Karpov', 'Catalina',
   'Gabi', 'Javi Soto', 'Kitsu', 'Mariano', 'Kevin',
-  'Romy', 'Ángel', 'Fernando', 'Dafne', 'Rocío', 'Coté', 'Gonzalo', 'Javo', 'Keno', 'Andrés',
+  'Romy', 'Ángel', 'Rey Fernando', 'Dafne', 'Rocío', 'Coté', 'Gonzalo', 'Javo', 'Keno', 'Andrés',
+  'Lua', 'Bremer', 'Benja', 'Clau',
 ];
 
 const LISTA_DEFAULT = [
-  'Vicho', 'Lucas', 'Bastian', 'Buri', 'Carlos', 'Diego', 'Catalina',
+  'Vicho', 'Lucas', 'Bastian', 'Buri', 'Carlos', 'Diogo Karpov', 'Catalina',
   'Gabi', 'Javi Rivas', 'Javi Soto', 'Jorge', 'Kev', 'Kitsu', 'Mariano',
-  'Romy', 'Claudio andres', 'Sofi', 'Fernando', 'Andre', 'Conco', 'Dafne', 'Rocío','Gonzalo', 'Coté', 'Javo', 'Keno', 'Andrés'
+  'Romy', 'Claudio andres', 'Sofi', 'Rey Fernando', 'Andre', 'Conco', 'Dafne', 'Rocío','Gonzalo', 'Coté', 'Javo', 'Keno', 'Andrés',
+  'Lua', 'Bremer', 'Benja', 'Clau'
 ];
 
 const ENTRENO = [
-  'Vicho', 'Lucas', 'Bastian', 'Buri', 'Diego', 'Catalina',
+  'Vicho', 'Lucas', 'Bastian', 'Buri', 'Diogo Karpov', 'Catalina',
   'Gabi', 'Gonzalo', 'Javi Soto', 'Jorge', 'Kev', 'Kitsu', 'Mariano',
-  'Romy', 'Fernando', 'Andre', 'Ángel', 'Dafne', 'Rocío', 'Coté', 'Javo', 'Keno', 'Andrés',
+  'Romy', 'Rey Fernando', 'Andre', 'Ángel', 'Dafne', 'Rocío', 'Coté', 'Javo', 'Keno', 'Andrés',
+  'Lua', 'Bremer', 'Benja', 'Clau',
 ];
 
 const getLeagueLogo = (eventSummary) => {

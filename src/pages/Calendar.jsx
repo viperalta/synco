@@ -574,27 +574,31 @@ const Calendar = () => {
 
   // Listas de asistentes por tipo de evento.
   const ASISTENTES_PASCO = [
-    'Vicho', 'Buri', 'Andre', 'Bastian', 'Diego', 'Catalina',
+    'Vicho', 'Buri', 'Andre', 'Bastian', 'Diogo Karpov', 'Catalina',
     'Claudio andres', 'Gabi', 'Javi Soto', 'Jorge', 'Kitsu', 'Lucas', 'Mariano',
-    'Romy', 'Fernando', 'Dafne', 'Coté', 'Javo', 'Keno', 'Andrés'
+    'Romy', 'Rey Fernando', 'Dafne', 'Coté', 'Javo', 'Keno', 'Andrés',
+    'Lua', 'Bremer', 'Benja', 'Clau'
   ];
 
   const ASISTENTES_ORIENTE = [
-    'Vicho', 'Lucas', 'Buri', 'Diego',
+    'Vicho', 'Lucas', 'Buri', 'Diogo Karpov',
     'Gabi', 'Javi Soto', 'Kitsu',
-    'Romy', 'Fernando', 'Dafne', 'Rocío', 'Kevin', 'Mariano', 'Coté', 'Gonzalo', 'Javo', 'Keno', 'Andrés'
+    'Romy', 'Rey Fernando', 'Dafne', 'Rocío', 'Kevin', 'Mariano', 'Coté', 'Gonzalo', 'Javo', 'Keno', 'Andrés',
+    'Lua', 'Bremer', 'Benja', 'Clau'
   ];
 
   const LISTA_DEFAULT = [
-    'Vicho', 'Lucas', 'Bastian', 'Buri', 'Carlos', 'Diego', 'Catalina',
+    'Vicho', 'Lucas', 'Bastian', 'Buri', 'Carlos', 'Diogo Karpov', 'Catalina',
     'Gabi', 'Javi Soto', 'Jorge', 'Kev', 'Kitsu', 'Mariano',
-    'Romy', 'Claudio andres', 'Fernando', 'Andre', 'Dafne', 'Rocío', 'Gonzalo', 'Coté', 'Javo', 'Keno', 'Andrés'
+    'Romy', 'Claudio andres', 'Rey Fernando', 'Andre', 'Dafne', 'Rocío', 'Gonzalo', 'Coté', 'Javo', 'Keno', 'Andrés',
+    'Lua', 'Bremer', 'Benja', 'Clau'
   ];
 
   const ENTRENO = [
-    'Vicho', 'Lucas', 'Bastian', 'Buri', 'Diego', 'Catalina',
+    'Vicho', 'Lucas', 'Bastian', 'Buri', 'Diogo Karpov', 'Catalina',
     'Gabi', 'Gonzalo', 'Javi Soto', 'Jorge', 'Kev', 'Kitsu', 'Mariano',
-    'Romy', 'Fernando', 'Andre', 'Ángel', 'Dafne', 'Rocío', 'Coté', 'Javo', 'Keno', 'Andrés'
+    'Romy', 'Rey Fernando', 'Andre', 'Ángel', 'Dafne', 'Rocío', 'Coté', 'Javo', 'Keno', 'Andrés',
+    'Lua', 'Bremer', 'Benja', 'Clau'
   ];
 
   // Función para obtener la lista de asistentes según el tipo de evento
